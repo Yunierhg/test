@@ -1,0 +1,19 @@
+{
+  "name": "challenge-backend",
+  "version": "1.0.0",
+  "description": "Fastify proxy demo for event management with mock external service.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node services",
+    "test": "node tests/circuitBreaker.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "fastify": "^4.28.0",
+    "msw": "^2.7.3"
+  }
+}
